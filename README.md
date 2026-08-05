@@ -1,42 +1,38 @@
-# Bracket Maker
+# Projects
 
-A super simple web app to:
-- register/login
-- create brackets by pasting one team per line
-- auto-size bracket to next power of two
-- pick BYE teams when needed
-- seed in pasted order or random
-- click winners to advance rounds
-- save brackets per user account
-- share a bracket via link so another user can add a copy to their account
+## Music Buzz
 
-## Run locally
+**Website:** [musicbuzz.app](https://musicbuzz.app)
+**Dates:** November 2025 – August 2026
+**Associated with:** Buzz Financial
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python app.py
-```
+A customer relationship management platform designed for music teachers, DJs, recording studios, and related professionals. Integrated external APIs to support secure payment processing.
 
-Open http://127.0.0.1:5000
+**Technologies:** Next.js, Tailwind CSS, AWS
 
-## Notes
+---
 
-- Data is stored in `app.db` (SQLite) in the project root.
-- Sharing currently creates a copy in the recipient's account.
+## Utah Tech Mathematics Continuing Education Website
 
-## Deploy and share (Render)
+**Dates:** April 2026 – August 2026
+**Associated with:** Utah Tech University
 
-1. Go to Render and connect your GitHub account.
-2. Create a new Blueprint service and pick this repo.
-3. Render will detect `render.yaml` and create the web app.
-4. In Neon (free tier), create a Postgres project and copy the connection string.
-5. In Render service settings, add env var `DATABASE_URL` with your Neon connection string.
-6. Redeploy, then open the Render URL and share it with your friend.
+Planned and developed a new website for Utah Tech University’s Mathematics Department.
 
-### Database behavior
+---
 
-- Local development uses SQLite (`app.db`) when `DATABASE_URL` is not set.
-- Hosted deployment should use Postgres via `DATABASE_URL` for durable data.
-# external-projects
+## UT Elevated
+
+**Website:** [src.utahtech.edu/ut-elevated](https://src.utahtech.edu/ut-elevated/)
+**Dates:** February 2026 – March 2026
+**Associated with:** Utah Tech University
+
+Developed the UT Elevated website for Utah Tech University’s Student Resource Center.
+
+---
+
+## Un Instant en Bouteille
+
+**Dates:** February 2026 – March 2026
+
+Collaborated remotely with a team of three students from across the United States for the L’Oréal Brandstorm 2026 competition. Developed the project’s logo, presentation deck, and pitch video.
